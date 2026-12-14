@@ -1,6 +1,7 @@
 <!-- ==================== ANIMATED HEADER ==================== -->
+<!-- ==================== ANIMATED HEADER ==================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=230&section=header&text=Mohamed%20Amine%20Bounja&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20%26%20AI%20Engineering%20Student%20%E2%80%A2%20ENSA%20F%C3%A8s&descAlignY=58&descSize=17" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=230&section=header&text=Mohamed%20Amine%20Bounja&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20and%20AI%20Engineering%20Student%20-%20ENSA%20Fes&descAlignY=58&descSize=17" width="100%" alt="Header Banner" />
 </p>
 
 <!-- ==================== TYPING ANIMATION ==================== -->
